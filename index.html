@@ -99,7 +99,7 @@ var ua=navigator.userAgent,os=(ua.match(/OS (\d+[_.]\d+)/)||ua.match(/Android [\
 var app=/Instagram|FBAN|FBAV|Messenger|Line\/|Snapchat|TikTok/.test(ua)?' | in-app browser':'';
 var msg='Details: '+String((err&&err.message)||err||'unknown').slice(0,140)+' | WebGL2 '+(gl?'yes':'NO')+' | '+os+app+' | unpack '+(typeof DecompressionStream==='function'?'yes':'no')+' | '+location.host;
 p.textContent=msg;
-['index.pck','index.wasm.bin','index.wasm'].forEach(function(f){fetch(f,{method:'HEAD',cache:'no-store'}).then(function(r){p.textContent+=' | '+f+' '+r.status;}).catch(function(e){p.textContent+=' | '+f+' failed';});});};</script></head>
+[(typeof GODOT_CONFIG!=='undefined'&&GODOT_CONFIG.mainPack)||'index.pck','index.wasm.bin','index.wasm'].forEach(function(f){fetch(f,{method:'HEAD',cache:'no-store'}).then(function(r){p.textContent+=' | '+f+' '+r.status;}).catch(function(e){p.textContent+=' | '+f+' failed';});});};</script></head>
 	<body>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
@@ -117,7 +117,7 @@ p.textContent=msg;
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":13966736,"index.wasm":43699190},"focusCanvas":true,"gdextensionLibs":[]};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":13982048,"index.wasm":43699190},"focusCanvas":true,"gdextensionLibs":[]};</script><script>(function(){var ua=navigator.userAgent;var phone=/iPhone|iPad|iPod|Android/i.test(ua)||(navigator.maxTouchPoints>1&&/Macintosh/.test(ua));if(phone){GODOT_CONFIG.mainPack='index-phone.pck';GODOT_CONFIG.fileSizes['index-phone.pck']=7790864;delete GODOT_CONFIG.fileSizes['index.pck'];}})();</script><script>
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
